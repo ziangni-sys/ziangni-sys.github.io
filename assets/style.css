@@ -440,6 +440,8 @@ h2::after {
 .pub-authors { margin: 0 0 .5rem !important; }
 .me { font-weight: 600; text-decoration: underline; text-decoration-color: var(--sand); text-underline-offset: .2em; }
 .pub-abstract { font-size: 1rem; color: var(--ink-soft); line-height: 1.55; margin-bottom: .8rem !important; }
+.pub-abstract sub { font-size: .7em; line-height: 0; }
+.nb { white-space: nowrap; }  /* names such as Max-k-Cut never break at their hyphens */
 .pub-links { display: flex; flex-wrap: wrap; gap: .5rem; }
 
 .pill {

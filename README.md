@@ -10,7 +10,7 @@ Ziang Ni 的学术主页，纯静态 HTML/CSS，无需构建，GitHub Pages 直�
 - `assets/akanezora.svg`: Akanezora Capital 的标志（原图去掉了四周的留白），在 About 第四条里公司名前当作小印章显示（样式见 `.firm`）
 - `scripts/ground.js`: 生成两个纹样单元（矢絣、青海波）的脚本（Node，无依赖）。运行 `node scripts/ground.js`，它只改写 `assets/style.css` 里 `/* gen:tiles */` 与 `/* /gen:tiles */` 之间的四行变量，标记以外的部分不动；运行两次结果相同。它还会核对页眉的家纹、About 列表的四个符号和 favicon 是否仍与渲染器画出的一致，不一致就报错退出
 - `tools/genji/`: 核对过的源氏香数据集和渲染器（见该目录的 README）
-- `assets/ziang_ni_cv.pdf`: 网页上链接的 CV，由 LaTeX 源文件编译而成，只是页眉里去掉了电话号码。更新 CV 时直接用新 PDF 覆盖这个文件（文件名不变，页面上的链接就不用改）
+- `assets/ziang_ni_cv.pdf`: 网页上链接的 CV，由 LaTeX 源文件编译而成；和完整版相比，页眉里去掉了电话号码，投稿中的论文不写会议名称（只写 Preprint）。CV 不限于一页。更新 CV 时直接用新 PDF 覆盖这个文件（文件名不变，页面上的链接就不用改）
 
 ## 版式
 
